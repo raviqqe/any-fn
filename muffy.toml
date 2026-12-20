@@ -9,7 +9,6 @@ timeout = "30s"
 
 [sites.default.cache]
 max_age = "1w"
-stale_while_revalidate = "1w"
 
 [sites.default.headers]
 user-agent = "Muffy"
@@ -21,6 +20,7 @@ interval = { initial = "500ms", cap = "10s" }
 statuses = [408, 500, 502, 503, 504]
 
 [sites.main]
+extend = "default"
 roots = ["README.md"]
 recurse = true
 
