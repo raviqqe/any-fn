@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/dependabot.yaml': []
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'raviqqe/muffy@v0.5.13'
+        - 'raviqqe/muffy@v0.5.15'
         - 'streetsidesoftware/cspell-action@v10.0.0'
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/release.yaml':
@@ -34,9 +34,9 @@ dependencies:
         repo_id: 743024449
         uses:
             - 'actions/cache@v6.1.0'
-    'raviqqe/muffy@v0.5.13':
-        ref: 'v0.5.13'
-        commit: 'sha1-0649d3053c06874e3560ccf128732d4fc629aeff'
+    'raviqqe/muffy@v0.5.15':
+        ref: 'v0.5.15'
+        commit: 'sha1-113f86283c704ec6e906d0b2c9868501a4fe397d'
         owner_id: 9584358
         repo_id: 972941557
         uses:
